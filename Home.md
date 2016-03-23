@@ -1,6 +1,8 @@
 Sample:
 
+***
 
+```
 <fieldType name="text_ansj" class="solr.TextField" positionIncrementGap="10" autoGeneratePhraseQueries="false" >
      		<analyzer type="index">
       			<tokenizer class="ctst.AnsjIndexTokenizerFactory" conf="ansj.conf"/>
@@ -19,3 +21,4 @@ Sample:
 	   		<filter class="ctst.filter.WeakFlagFilterFactory"/>
      		</analyzer>
 </fieldType>
+```
